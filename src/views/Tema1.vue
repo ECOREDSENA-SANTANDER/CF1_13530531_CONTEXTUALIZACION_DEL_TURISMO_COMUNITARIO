@@ -12,7 +12,7 @@
           :style="{'background-image': `url(${require('@/assets/curso/Tema1/img01.png')})`}"
         )
         .bloque-texto-g__texto.p-4
-          p.mb-0 De acuerdo con la ONU Turismo (2025) el sector turístico mantuvo una trayectoria ascendente a pesar de la inflación en los servicios y la incertidumbre por conflictos geopolíticos. Las proyecciones sugieren que esta tendencia persistirá, impulsada por la estabilidad económica global. Este escenario favorecerá la recuperación de las regiones más apartadas y permitirá superar los niveles de 2019, año referente de la última década.
+          p.mb-0 De acuerdo con ONU Turismo (2025), organismo especializado de la Organización de las Naciones Unidas (ONU), el sector turístico mantuvo una trayectoria ascendente a pesar de la inflación en los servicios y la incertidumbre por conflictos geopolíticos. Las proyecciones sugieren que esta tendencia persistirá, impulsada por la estabilidad económica global. Este escenario favorecerá la recuperación de las regiones más apartadas y permitirá superar los niveles de 2019, año referente de la última década. 
             br
             br
          
