@@ -163,7 +163,7 @@
               h4.mb-1 ABC de la formalización turística en Colombia - MinCIT
               p.mb-0 Para ampliar la información sobre los trámites de formalización, se recomienda consultar la infografía oficial del Ministerio de Comercio, Industria y Turismo:
             .col-sm-auto
-              a.boton.bg7(:href="obtenerLink('/downloads/anexos/Anexo_02_Abecé_de_la_Formalización_Turística.pdf')" target="_blank")
+              a.boton.bg7(:href="obtenerLink('/downloads/anexos/Anexo_02_Abece_de_la_Formalizacion_Turistica.pdf')" target="_blank")
                 span Descargar
                 i.fas.fa-file-download
 
